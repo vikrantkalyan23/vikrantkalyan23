@@ -17,14 +17,14 @@
 
 ## About
 
-I'm a software engineer with **12+ years of experience** designing and delivering enterprise-grade web applications, from CRM and ERP platforms to high-traffic consumer products. My work sits at the intersection of **system design, clean architecture, and performance engineering**.
+I'm a software engineer with **14+ years of experience** designing and delivering enterprise-grade web applications, from CRM and ERP platforms to high-traffic consumer products. My work sits at the intersection of **system design, clean architecture, and performance engineering**.
 
 Today, I'm extending that foundation into **AI engineering**: building LLM-powered applications, RAG pipelines, and agentic systems that solve real business problems at production scale.
 
 | | |
 |---|---|
 | **Role** | Solution Architect / Full Stack Engineer |
-| **Experience** | 12+ years across product and enterprise delivery |
+| **Experience** | 14+ years across product and enterprise delivery |
 | **Focus** | Scalable architecture, AI-powered SaaS, intelligent enterprise solutions |
 | **Location** | Chandigarh, India |
 
