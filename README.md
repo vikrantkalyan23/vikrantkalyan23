@@ -4,7 +4,7 @@
 
 ### Solution Architect · Full Stack Engineer · AI Engineer
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=12%2B+years+building+enterprise+software;Scalable+systems+%7C+Clean+architecture;Now+building+AI-powered+SaaS+products" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=14%2B+years+building+enterprise+software;Scalable+systems+%7C+Clean+architecture;Now+building+AI-powered+SaaS+products" alt="Typing SVG" /></a>
 
 <p>
   <a href="https://www.vikrantkalyan.com"><img src="https://img.shields.io/badge/Portfolio-vikrantkalyan.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
